@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #2b2d42;
+  color: white;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+#about {
+  background: #edf2f4;
+}
+
+#skills ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+#skills li {
+  display: inline-block;
+  background: #8d99ae;
+  color: white;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+.project-card {
+  background: #edf2f4;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 400px;
+  border-radius: 8px;
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #2b2d42;
+  font-weight: bold;
+}
+
+#contact {
+  background: #2b2d42;
+  color: white;
+}
+.cert-card {
+  background: #edf2f4;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 500px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.cert-card h3 {
+  color: #2b2d42;
+  margin-bottom: 8px;
+}
